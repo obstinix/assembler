@@ -1,0 +1,8 @@
+['AD', 'START', 100]
+['IS', 'MOVER', 1, 'NUM']
+['IS', 'ADD', 2, 'ONE']
+['IS', 'MOVEM', 1, 'RESULT']
+['AD', 'END']
+['DL', 'DC', '5']
+['DL', 'DC', '1']
+['DL', 'DS', '1']
